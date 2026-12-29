@@ -12,7 +12,7 @@
     "playwright-core": "1.66.0",
     "typebox": "1.4.5",
     "yargs-parser": "22.0.0",
-    "zod": "4.6.7"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",

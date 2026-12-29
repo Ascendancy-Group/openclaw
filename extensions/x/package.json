@@ -8,7 +8,7 @@
     "linkify-it": "6.1.0",
     "solid-js": "2.0.5",
     "tlds": "1.261.0",
-    "zod": "4.6.7"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@openclaw/plugin-sdk": "workspace:*",

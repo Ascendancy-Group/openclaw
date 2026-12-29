@@ -11,7 +11,7 @@
     "kysely": "0.29.9",
     "solid-js": "2.0.5",
     "typebox": "1.4.5",
-    "zod": "4.6.7"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@openclaw/gateway-client": "workspace:*",
