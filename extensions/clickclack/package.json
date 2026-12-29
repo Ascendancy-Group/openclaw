@@ -9,7 +9,7 @@
     "./runtime-api.js": "./dist/runtime-api.js"
   },
   "dependencies": {
-    "zod": "4.6.7"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@openclaw/plugin-sdk": "workspace:*",
