@@ -397,8 +397,8 @@ importers:
         specifier: 3.1.0
         version: 3.1.0
       minimatch:
-        specifier: 10.2.6
-        version: 10.2.6
+        specifier: 11.0.10
+        version: 11.0.10
       music-metadata:
         specifier: 12.8.5
         version: 12.8.5(supports-color@10.2.2)
@@ -1429,8 +1429,8 @@ importers:
         specifier: 0.29.1
         version: 0.29.1
       minimatch:
-        specifier: 10.2.6
-        version: 10.2.6
+        specifier: 11.0.10
+        version: 11.0.10
       typebox:
         specifier: 1.4.5
         version: 1.4.5
@@ -3129,8 +3129,8 @@ importers:
         specifier: workspace:*
         version: link:../retry
       minimatch:
-        specifier: 10.2.6
-        version: 10.2.6
+        specifier: 11.0.10
+        version: 11.0.10
       p-map:
         specifier: 7.1.1
         version: 7.1.1
@@ -9228,6 +9228,10 @@ packages:
   minimatch@10.2.6:
     resolution: {integrity: sha512-vpLQEs+VLCr1nU0BXS07maYoFwlDAH0gngQuuttxIwutDFEMHq2blX+8vpgxDdK3J1PwjCJiep77OitTZ4Ll1A==}
     engines: {node: 18 || 20 || >=22}
+
+  minimatch@11.0.10:
+    resolution: {integrity: sha512-L3/cjhQ5E6lft0VCp/2mO3Ic74RnutKy3rz7iGwp/6w1hKcO262g2rbfacFyw6eBig5OdI0nu5PpuA0/WQs9Tw==}
+    engines: {node: 20 || >=22}
 
   minimatch@11.0.19:
     resolution: {integrity: sha512-k74Kq8GIMPEh/ygepGxIYNv/AMT1lf98ckFRB9HnSAkGdEjyXih2Y+kb/jGLU8myZtadZa2ldDunKROH4rEn6Q==}
@@ -17324,6 +17328,11 @@ snapshots:
 
   minimatch@10.2.6:
     dependencies:
+      brace-expansion: 5.0.12
+
+  minimatch@11.0.10:
+    dependencies:
+      '@isaacs/nonrecursive-glob-match': 1.1.9
       brace-expansion: 5.0.12
 
   minimatch@11.0.19:
